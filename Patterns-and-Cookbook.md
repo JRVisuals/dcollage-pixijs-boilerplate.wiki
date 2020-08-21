@@ -1,3 +1,10 @@
+## PIXI Documentation
+
+- PIXIJS has excellent documentation and community support
+- [Main Documentation](https://pixijs.download/dev/docs/index.html)
+- [https://pixijs.io/examples/#/demos-basic/](https://pixijs.io/examples/#/demos-basic/)
+- [https://pixijs.io/pixi-filters/docs/](https://pixijs.io/pixi-filters/docs/)
+
 ## PIXI Containers and mainContainer
 
 - `PIXI.Container` is a display object that can include additional display objects and/or containers (I think of it as a movieClip)
