@@ -50,6 +50,9 @@ If you choose, you can follow the existing component pattern or extend it or ign
 - Each component module has a `ComponentProps` type (sometimes default, sometimes unique)
 - Beyond that it's up to you how tight to go with TS
 
+## Path Alias and Relative Paths
+- `@src/` will get you to the root of the project -- no need to `../../../` your way to `constants` or `assets` just `@src/contstants` and `@src/assets`
+
 ## Eventing and Application Access
 
 - Currently events are all handled via callbacks; this has been sufficient for basic projects but a more robust pub-sub/eventBus is on the roadmap
