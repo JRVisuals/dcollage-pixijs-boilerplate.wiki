@@ -2,8 +2,9 @@
 
 - PIXIJS has excellent documentation and community support
 - [Main Documentation](https://pixijs.download/dev/docs/index.html)
-- [https://pixijs.io/examples/#/demos-basic/](https://pixijs.io/examples/#/demos-basic/)
-- [https://pixijs.io/pixi-filters/docs/](https://pixijs.io/pixi-filters/docs/)
+- [Examples](https://pixijs.io/examples/#/demos-basic/)
+- [Filter (Shader Library) Documentation](https://pixijs.io/pixi-filters/docs/)
+- [Article About Custom Filters / Shaders ](http://blog.cjgammon.com/pixijs-filters)
 
 ## PIXI Containers and mainContainer
 
