@@ -4,7 +4,7 @@ Welcome to the dcollage-pixijs-boilerplate wiki!
 dCollage is a lightly opinionated PIXIJS based digital collage boilerplate with game dev aspirations and a component driven paradigm written in TypeScript. This repo (`dcollage-pixijs-boilerplate`) is a template repo which you can use to kickstart your dCollage projects or any PIXIJS project if you want to strip out and ignore the opinionated and component-driven bits.
 
 ## Overview
-There is a lot of good information in the main project [https://github.com/jrod-disco/dcollage-pixijs-boilerplate/blob/master/README.md] (README.md) which may eventually migrate here - but for now check out the Getting Started section of the readme.
+There is a lot of good information in the main project [README.md](https://github.com/jrod-disco/dcollage-pixijs-boilerplate/blob/master/README.md) which may eventually migrate here - but for now check out the **Getting Started** section of the readme.
 
 ## Contributing
 Contributions to this project are welcome and appreciated.
