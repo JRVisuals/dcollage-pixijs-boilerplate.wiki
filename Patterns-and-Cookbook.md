@@ -34,6 +34,13 @@ If you choose, you can follow the existing component pattern or extend it or ign
 - Each component directory has an `index.ts` and its export is added to the barrel file at `./src/components/index.ts`
 - If you want to submit a useful component to the library please do it via individual PR
 
+## TypeScript
+
+- TypeScript is a thing
+- Each component module has a unique interface named after its component which defines which functions are returned by and can be called on the component module instance
+- Each component module has a `ComponentProps` type (sometimes default, sometimes unique)
+- Beyond that it's up to you how tight to go with TS
+
 ## Eventing and Application Access
 
 - Currently events are all handled via callbacks; this has been sufficient for basic projects but a more robust pub-sub/eventBus is on the roadmap
