@@ -4,7 +4,7 @@
 - dCollage bootstraps itself with a `mainContainer` which is added to the PIXI application `stage` by default in the `initPIXI` function
 - from `main.ts` you can add display objects to `mainContainer`; these can be sprites, graphics, or other containers
 
-## DCollage Prebuilt Components Library
+## dCollage Prebuilt Components Library
 
 - Components should be barreled up into a single `COMP` import, in addition "prebuilt componenents" that come with the boilerplate are double-barreled (shame on me) and available via `COMP.LIB`
 - if you follow this pattern you can create a new component by:
@@ -23,6 +23,16 @@
 - This allows for components to have a discreet "rendered" container as well as any logic and exposed functions the returned module object has available
 - It is key to note that components are functional modules rather than classes but this doesn't mean you couldn't use classes if you wanted to. See for more info: [The Revealing Module Pattern in Javascript](https://gist.github.com/zcaceres/bb0eec99c02dda6aac0e041d0d4d7bf2)
 
+## Making Components
+If you choose, you can follow the existing component pattern or extend it or ignore it.
+- A simple example can be found in `./src/components/exampleComponent` this directory can be duplicated  - various type and export names can be updated, functions can be added as needed, and you are good to go
+- The most basic requirements: your ComponentPops accept a pos object if you want to adjust the position of your component's internal container, your component function returns a reference to its internal container
+- Secondary requirements: your component function returns a `reset` function, and an `update` function - these aren't necessary but they've come in handy so far
+- The `update(delta)` function for each component can be "registered" for each component instance in `./src/main.ts` this will assure that it gets called every tick -- alternatively you can nest components in such a way that a "controller" or "manager" component has its `update` registered in `main.ts` but its managed components have their updates called by the "manager" -- this can help with conditional updates, etc.
+- Make your component directories right in `./src/components`
+- Each component has a directory who's name matches the export name of the module
+- Each component directory has an `index.ts` and its export is added to the barrel file at `./src/components/index.ts`
+- If you want to submit a useful component to the library please do it via individual PR
 
 ## Eventing and Application Access
 
