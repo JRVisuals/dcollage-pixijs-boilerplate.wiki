@@ -1,3 +1,9 @@
+## PIXI Containers and mainContainer
+
+- `PIXI.Container` is a display object that can include additional display objects and/or containers (I think of it as a movieClip)
+- dCollage bootstraps itself with a `mainContainer` which is added to the PIXI application `stage` by default in the `initPIXI` function
+- from `main.ts` you can add display objects to `mainContainer`; these can be sprites, graphics, or other containers
+
 ## DCollage Prebuilt Components Library
 
 - Components should be barreled up into a single `COMP` import, in addition "prebuilt componenents" that come with the boilerplate are double-barreled (shame on me) and available via `COMP.LIB`
