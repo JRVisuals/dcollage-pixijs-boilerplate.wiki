@@ -1,6 +1,7 @@
 ## PIXI Documentation
 
-- PIXIJS has excellent documentation and community support
+PIXIJS has excellent documentation and community support. Here are some important resources.
+
 - [Main Documentation](https://pixijs.download/dev/docs/index.html)
 - [Examples](https://pixijs.io/examples/#/demos-basic/)
 - [Filter (Shader Library) Documentation](https://pixijs.io/pixi-filters/docs/)
@@ -14,7 +15,7 @@
 
 ## dCollage Prebuilt Components Library
 
-- Components should be barreled up into a single `COMP` import, in addition "prebuilt componenents" that come with the boilerplate are double-barreled (shame on me) and available via `COMP.LIB`
+- Components should be barreled up into a single `COMP` import, in addition "prebuilt components" that come with the boilerplate are double-barreled (shame on me) and available via `COMP.LIB`
 - if you follow this pattern you can create a new component by:
 
   `const newComponent = COMP.LIB.prebuiltComponentName({prebuiltComponentPropsObject})`
