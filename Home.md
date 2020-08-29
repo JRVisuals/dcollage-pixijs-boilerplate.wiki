@@ -15,5 +15,7 @@ Contributions to this project are welcome and appreciated.
 
 - If you create any components that you feel should be included in the boilerplate component library please submit those as well. Name your branch `com-lib-yourComponentName` for easy identification.
 
+- Make sure to check the `next` branch for larger updates
+
 ## Attribution
 This repo is open-source under the MIT license and does not have any attribution requirements but if you make something cool using it please let me know - I'd love to added to the examples section. Also it would be swell if you left in the console tag.
